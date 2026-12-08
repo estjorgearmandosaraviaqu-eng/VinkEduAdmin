@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../VinkEduWeb/VinkEduWeb.csproj" Id="e07485c3-5fb3-4dd5-917c-0cd4e9dd85bd" />
+  <Project Path="VinkEduAdmin.csproj" />
+</Solution>
